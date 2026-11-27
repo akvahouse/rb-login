@@ -21,7 +21,7 @@
 <body>
 <p id="msg">Signing in to Render Board...</p>
 <script>
-  var BOARD = 'http://renderfarm133:8010'
+  var BOARD = 'http://renderfarm133:8000'
   var q = window.location.search
   if (/[?&](code|error)=/.test(q)) {
     window.location.replace(BOARD + '/api/auth/google/callback' + q)
